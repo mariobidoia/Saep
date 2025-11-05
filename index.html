@@ -552,7 +552,7 @@
             },
             {
               "questionNumber": 3,
-              "question": "Um técnico em desenvolvimento de sistemas está montando um projeto IoT usando um microcontrolador para controlar uma lâmpada de LED. A lâmpada possui uma tensão de 2 V e uma corrente máxima de 0,02 A. O microcontrolador fornece uma tensão de 5 V. ... será necessário o uso de um resistor ... o técnico resolveu colocar um de 450 Ω.",
+              "question": "Um técnico em desenvolvimento de sistemas está montando um projeto IoT usando um microcontrolador para controlar uma lâmpada de LED. A lâmpada possui uma tensão de 2 V e uma corrente máxima de 0,02 A. O microcontrolador fornece uma tensão de 5 V. em suas portas digitais. Devido à diferença entre as tensões, será necessário o uso de um resistor de valor igual a 150 ohms, para limiytar a corrente enviada ao LED. No entanto, não há um resistor com esse valor disponível, então, o técnico resolveu colocar um de 450 Ω.",
               "answerOptions": [
                 { "text": "queimar, pois a corrente ultrapassará seu limite máximo.", "isCorrect": false },
                 { "text": "acender com maior brilho, pois a corrente será maior que 5 V.", "isCorrect": false },
@@ -564,13 +564,13 @@
             },
             {
               "questionNumber": 4,
-              "question": "Um estudante está aprendendo sobre linguagens de programação para integração IoT... realizou a montagem de um circuito no Arduino Uno para acender um LED... Na programação, utilizou a linguagem C++ ... acenda por dois segundos e, em seguida, fique [apagado por 5 segundos]... Os comandos ausentes no código fonte acima são, respectivamente:",
+              "question": "Um estudante está aprendendo sobre linguagens de programação para integração IoT no curso de desenvolvimenot de sistemas e, realizou a montagem de um circuito no Arduino Uno para acender um LED na cor verde. Na programação, utilizou a linguagem C++ para definir que, ao iniciar o led, acenda por dois segundos e, em seguida, fique apagado por 5 segundos. Assim, reinicia o processo (loop), conforme demostra a imagem desenvolvida no simulador ThinkerCad. Os comandos ausentes no código fonte acima são, respectivamente:",
               "answerOptions": [
                 { "text": "INPUT, LOW, 2000, HIGH e 5000.", "isCorrect": false },
                 { "text": "INPUT, HIGH, 2000, LOW e 5000.", "isCorrect": false },
                 { "text": "OUTPUT, LOW, 2000, HIGH e 5000.", "isCorrect": false },
                 { "text": "OUTPUT, HIGH, 2000, LOW e 5000.", "isCorrect": true },
-                { "text": "[Alternativa não visível/cortada]", "isCorrect": false }
+                { "text": "OUTPUT, HIGH, 5000, LOW e 2000.", "isCorrect": false }
               ],
               "rationale": "1- `pinMode` deve ser `OUTPUT` (para o LED). 2- `digitalWrite` inicial para acender é `HIGH`. 3- `delay` de dois segundos é `2000`ms. 4- `digitalWrite` para apagar é `LOW`. 5- `delay` de cinco segundos é `5000`ms.",
               "image": "questao4"
